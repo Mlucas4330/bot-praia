@@ -7,7 +7,7 @@ export default {
   // {{contagem}} = frase dos dias que faltam | {{llm}} = curiosidade do Gemini
   // {{sorteado}} = @menção de um integrante aleatório | {{data}} = data de hoje
   // A mensagem final é toda convertida para minúsculas.
-  mensagem: 'bom diaaa, galera ☀️\n\n{{contagem}}\n\n📚 curiosidade do dia:\n{{llm}}\n\n{{sorteado}}, vai tomar no cu 🖕',
+  mensagem: 'bom dia, pessoal ☀️\n\n{{contagem}}\n\n📚 curiosidade do dia:\n{{llm}}\n\n{{sorteado}}, vai tomar no cu 🖕',
 
   prompt:
     'Conte uma curiosidade específica e pouco conhecida sobre a política brasileira, algo que a maioria das pessoas ' +
@@ -15,8 +15,9 @@ export default {
     'Evite as curiosidades batidas e famosas, como o rinoceronte Cacareco, o Macaco Tião ou o Tiririca. ' +
     'Pode ser de qualquer época: Império, República Velha, Era Vargas, ditadura, redemocratização, Congresso, ' +
     'eleições, leis bizarras, bastidores de Brasília, políticos excêntricos. ' +
-    'Escreva como se estivesse mandando no grupo de WhatsApp dos amigos: tudo em letras minúsculas, tom despojado ' +
-    'e bem-humorado, pode usar "pra", "tá", "né" e gírias leves. ' +
+    'Escreva como uma mensagem num grupo de amigos: tudo em letras minúsculas, tom leve e informal, ' +
+    'mas em português neutro, sem gírias nem expressões típicas de nenhuma região do Brasil ' +
+    '(nada de "mano", "meu", "né", "tipo", "véi", "bah", "uai" e afins). ' +
     'No máximo 3 frases curtas, sem tomar partido e só com fatos dos quais você tem certeza. ' +
     'Nada de boatos, lendas, fofocas ou histórias não confirmadas: só fatos documentados e aceitos pelos historiadores. ' +
     'Responda apenas com a curiosidade, sem título, sem aspas e sem emojis.',
