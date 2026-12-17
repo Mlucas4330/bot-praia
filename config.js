@@ -7,7 +7,8 @@ export default {
   // {{contagem}} = frase dos dias que faltam | {{llm}} = curiosidade do Gemini
   // {{sorteado}} = @menção de um integrante aleatório | {{data}} = data de hoje
   // A mensagem final é toda convertida para minúsculas.
-  mensagem: 'bom dia, pessoal ☀️\n\n{{contagem}}\n\n📚 curiosidade do dia:\n{{llm}}\n\n{{sorteado}}, vai tomar no cu 🖕',
+  // Sem {{llm}} o Gemini não é chamado; sem {{sorteado}} ninguém é sorteado.
+  mensagem: 'bom dia, pessoal ☀️\n\n{{contagem}}',
 
   prompt:
     'Conte uma curiosidade específica e pouco conhecida sobre a política brasileira, algo que a maioria das pessoas ' +
